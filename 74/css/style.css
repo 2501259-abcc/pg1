@@ -1,0 +1,218 @@
+body {
+    font-family: sans-serif;
+    background-color: #fae9c3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 10px;
+    margin: 10px;
+  }
+
+  #studyPanel {
+    background: #fff;          /* 背景色 */
+    padding: 5px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    
+    /* 幅をカレンダーに合わせる */
+    width: 450px;              /* カレンダーと同じ幅 */
+    margin: 20px auto 0 auto;  /* 上下余白と中央寄せ */
+    text-align: center;        /* 中の文字やボタンを中央に */
+  }
+  
+
+  #studyPanel button {
+    background-color: #f7e8aa; /* 好きな色に変更 */
+    width: 125px;              /* 幅を固定 */
+    height: 40px;              /* 高さを固定 */
+    border-radius: 8px;        /* 角丸 */
+    border: 1px solid #aaa;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0px;
+  }
+  
+  #studyPanel button:hover {
+    background-color: #f0d77f; /* ホバー時に少し濃く */
+  }
+
+  #studyTime {
+    list-style: none;   /* デフォルトの点を消す */
+    padding: 0;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  #studyTime li {
+    font-weight: bold;  /* ←ここで太字にする */
+    font-size: 16px;    /* お好みで文字サイズも調整 */
+    margin: 5px 0;      /* 上下に少し余白 */
+  }
+  
+  
+  
+  .calendar-wrapper {
+    text-align: center;
+  }
+  
+  .calendar-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  #calendar {
+    width: 400px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+  }
+  
+  th, td {
+    border: 1px solid #ccc;
+    height: 70px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 30px;
+  }
+  
+  th {
+    background-color: #f0f0f0;
+  }
+  
+  .sun {
+    color: red;
+  }
+  
+  .sat {
+    color: blue;
+  }
+  
+  caption {
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    background-color: #eee;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background-color: #ddd;
+  }
+  .sun {
+    color: red;
+  }
+  
+  .sat {
+    color: blue;
+  }
+  
+  .holiday {
+    color: green;
+    font-weight: bold;
+  }
+
+  #studyPanel {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+  
+  #studyPanel button {
+    margin: 5px;
+  }
+  
+  /*本日の日付のマーク*/
+  td {
+    border: 1px solid #ccc;
+    height: 70px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 30px;
+    position: relative; /* ←追加 */
+  }
+
+  td.today {
+    background-color: transparent;
+  }
+  
+  td.today::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: #f7e8aa;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+  }
+  
+  td.today {
+    position: relative;
+    font-weight: bold;
+    color: white;
+  }
+  
+  td.today {
+    z-index: 1;
+  }
+  
+  /* 数字は前面 */
+.day-number {
+  position: relative;
+  z-index: 1;
+  font-weight: bold;
+  display: inline-block;
+}
+
+/* 学習済みの小さな丸 */
+.completed-dot {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  background-color: green;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+#calendar {
+  width: 400px;
+  min-height: 300px; /* 高さを確保 */
+  border: 1px solid #ccc; /* 枠を見えるように */
+}
+
+#monthlyTotal {
+  width: 450px;             /* カレンダーと同じ幅に固定 */
+  font-size: 20px;
+  font-weight: bold;
+  background-color: #ffe4a1;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 10px auto 0 auto; 
+}
+

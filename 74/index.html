@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>2026年カレンダー</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="calendar-wrapper">
+    <div id="studyPanel" style="display:none; margin-top:20px;">
+      <h2 id="selectedDate"></h2>
+      <button id="startStudy">学習開始</button>
+      <button id="endStudy">学習終了</button>
+      <ul id="studyTime"></ul> <!-- ここをULに変更すると縦並び -->
+    </div>
+
+    <h1>2026年学習カレンダー</h1>
+    <div class="calendar-container">
+      <button id="prevMonth">&lt; 前月</button>
+      <div id="calendar"></div> <!-- カレンダー描画用はここだけ -->
+      <button id="nextMonth">次月 &gt;</button>
+    </div>
+
+    <!-- 月合計表示はここに1回だけ -->
+    <p id="monthlyTotal">今月の合計学習時間：0分0秒</p>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
